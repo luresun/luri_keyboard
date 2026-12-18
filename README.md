@@ -11,7 +11,7 @@ install Keyman app on your mobile phone and go to Keyman Setting and install thi
 * luri file is luri keyboard for xkb (linux systems)
 
  
- ## 2. Luri Alphabet to IPA Mapping Guide
+ ## 2. Luri Alphabet (alefbei Sarvaxöyi) to IPA Mapping Guide
 
 ### Vowels Mapping
 
