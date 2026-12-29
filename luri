@@ -5,7 +5,7 @@ xkb_symbols "basic" {
     name[Group1]= "Luri";
 
     // Vowels with diacritics (AltGr + Key)
-    key <AD03> { [ e,            E,            ecircumflex, Ecircumflex ] }; // AltGr+e = ê, AltGr+Shift+e = Ê
+    key <AD03> { [ e,            E,            eabovedot,   Eabovedot   ] }; // AltGr+e = ė, AltGr+Shift+e = Ė
     key <AD07> { [ u,            U,            udiaeresis,  Udiaeresis  ] }; // AltGr+u = ü, AltGr+Shift+u = Ü
     key <AD08> { [ i,            I,            icircumflex, Icircumflex ] }; // AltGr+i = î, AltGr+Shift+i = Î
     key <AD09> { [ o,            O,            odiaeresis,  Odiaeresis  ] }; // AltGr+o = ö, AltGr+Shift+o = Ö
